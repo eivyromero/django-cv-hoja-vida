@@ -31,6 +31,7 @@ if RENDER_EXTERNAL_HOSTNAME:
 # Si no hay RENDER_EXTERNAL_HOSTNAME, permite todos (solo para desarrollo)
 if not ALLOWED_HOSTS:
     ALLOWED_HOSTS = ['*']
+    CSRF_TRUSTED_ORIGINS = ['https://alexis-cuellar.onrender.com']
 
 # --------------------------------------------------
 # APPLICATIONS
